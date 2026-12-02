@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-AUTOGOV_VERSION='v1.4.5'
-AUTOGOV_COMMIT='c78ba4d39b3e7a2fc752389f738aeddd53b8eba5'
-OPA_VERSION='v1.20.2'
-AUTOGOV_SHA256='8d71b5b3a5108b53b31e35a57d4b7234d61009a5b8c661e7efa3b43f793b43bc'
+AUTOGOV_VERSION='v1.4.11'
+AUTOGOV_COMMIT='62f120db78b650a9910d43e90f0a9546930c0e49'
+OPA_VERSION='v1.22.0'
+AUTOGOV_SHA256='1c918312a6b5b4054c783d7bd470f69998ee09bdce9b8737d744fefacb22f8b1'
 
 fail() { echo "FAIL: $*" >&2; exit 1; }
 assert_contains() { grep -Fq -- "$2" "$1" || fail "expected '$2' in $1"; }
