@@ -87,7 +87,7 @@ for input_file in \
   rw-attest-blob-offline.yaml rw-attest-blob.yaml rw-attest-image.yaml \
   rw-build-blob-offline.yaml rw-build-blob.yaml rw-build-image.yaml \
   rw-release.yaml rw-verify-offline.yaml rw-verify.yaml; do
-  assert_input_default "$repo_root/.github/workflows/$input_file" autogov-version 93fad35ab887937ff8ecc2229f9468b14ac66b04 # v1.4.6
+  assert_input_default "$repo_root/.github/workflows/$input_file" autogov-version 62f120db78b650a9910d43e90f0a9546930c0e49 # v1.4.11
 done
 
 while IFS='|' read -r installer_file expected_count; do

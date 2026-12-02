@@ -22,7 +22,7 @@ on:
         description: 'The autogov release version to download and use.'
         required: false
         type: string
-        default: 93fad35ab887937ff8ecc2229f9468b14ac66b04 # v1.4.6
+        default: 62f120db78b650a9910d43e90f0a9546930c0e49 # v1.4.11
       vsa-artifact-id:
         description: 'Comma-delimited artifact IDs of VSAs to upload as release assets.'
         required: false
