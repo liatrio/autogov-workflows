@@ -1,9 +1,23 @@
 {
   "identities": [
     {
+      "version": "1.2.7",
+      "sha": "2a1b0f2677e9a1b37bf074a0db07738f5a62f6d0",
+      "status": "latest",
+      "identities": [
+        "https://github.com/liatrio/autogov-workflows/.github/workflows/rw-verify.yaml@2a1b0f2677e9a1b37bf074a0db07738f5a62f6d0",
+        "https://github.com/liatrio/autogov-workflows/.github/workflows/rw-attest-blob-offline.yaml@2a1b0f2677e9a1b37bf074a0db07738f5a62f6d0",
+        "https://github.com/liatrio/autogov-workflows/.github/workflows/rw-attest-image.yaml@2a1b0f2677e9a1b37bf074a0db07738f5a62f6d0",
+        "https://github.com/liatrio/autogov-workflows/.github/workflows/rw-verify-offline.yaml@2a1b0f2677e9a1b37bf074a0db07738f5a62f6d0",
+        "https://github.com/liatrio/autogov-workflows/.github/workflows/rw-attest-blob.yaml@2a1b0f2677e9a1b37bf074a0db07738f5a62f6d0"
+      ],
+      "added": "2026-12-02",
+      "expires": "2027-12-02"
+    },
+    {
       "version": "1.2.6",
       "sha": "87f718af25da40a2c74be608c06dccd5a3aca650",
-      "status": "latest",
+      "status": "approved",
       "identities": [
         "https://github.com/liatrio/autogov-workflows/.github/workflows/rw-attest-blob.yaml@87f718af25da40a2c74be608c06dccd5a3aca650",
         "https://github.com/liatrio/autogov-workflows/.github/workflows/rw-verify-offline.yaml@87f718af25da40a2c74be608c06dccd5a3aca650",
@@ -490,8 +504,8 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-18",
-    "version": "v1.2.6",
+    "last_updated": "2026-12-02",
+    "version": "v1.2.7",
     "maintainer": "@liatrio/tag-autogov"
   }
 }
