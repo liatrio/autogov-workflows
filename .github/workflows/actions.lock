@@ -27,8 +27,8 @@ workflows:
     '.github/workflows/scorecard.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/upload-artifact@v7.0.2'
-        - 'github/codeql-action@v4.39.3'
-        - 'ossf/scorecard-action@v2.5.0'
+        - 'github/codeql-action@v4.39.5'
+        - 'ossf/scorecard-action@v2.6.0'
     '.github/workflows/wf-slack-alert.yaml': []
 dependencies:
     'actions/attest@v4.2.2':
@@ -56,9 +56,9 @@ dependencies:
         commit: 'sha1-8aa5831fb8d48d8f76594c7ddde61ae58019f550'
         owner_id: 5429470
         repo_id: 287743349
-    'github/codeql-action@v4.39.3':
-        ref: 'v4.39.3'
-        commit: 'sha1-33d7b85da1a04171e211befe2c739303b9a4c066'
+    'github/codeql-action@v4.39.5':
+        ref: 'v4.39.5'
+        commit: 'sha1-915412ff23e8b7659517e607487dbeae018f2934'
         owner_id: 9919
         repo_id: 259445878
     'octo-sts/action@v1.1.1':
@@ -66,8 +66,8 @@ dependencies:
         commit: 'sha1-f603d3be9d8dd9871a265776e625a27b00effe05'
         owner_id: 160145231
         repo_id: 749429568
-    'ossf/scorecard-action@v2.5.0':
-        ref: 'v2.5.0'
-        commit: 'sha1-fa7117db83c52d787ae5a89f350999701505d78e'
+    'ossf/scorecard-action@v2.6.0':
+        ref: 'v2.6.0'
+        commit: 'sha1-23f22cd43608bae7a1f1fa2603d7314dee9538a5'
         owner_id: 67707773
         repo_id: 421101922
