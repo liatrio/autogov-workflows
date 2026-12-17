@@ -17,7 +17,7 @@ on:
         description: The autogov version to use.
         required: false
         type: string
-        default: 62f120db78b650a9910d43e90f0a9546930c0e49 # v1.4.11
+        default: 00ceea6f46829716dafbe99bd56405d6dd0768b6 # v1.4.13
       octo-sts-read-scope:
         description: >
           octo-sts scope for the release job's autogov CLI download. Leave empty
