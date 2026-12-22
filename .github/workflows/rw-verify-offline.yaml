@@ -43,7 +43,7 @@ on:
         description: The autogov version to use (input name retained for backwards compatibility).
         required: false
         type: string
-        default: 00ceea6f46829716dafbe99bd56405d6dd0768b6 # v1.4.13
+        default: 533ba5e2d235ce73f0d076d8aeabe2254ce13668 # v1.4.14
       allow-failed-vsa:
         description: When false (default), a FAILED policy result fails this job AFTER the FAILED VSA has been attested and uploaded, so the record is preserved but the release is blocked. Set true to keep the advisory (non-gating) behavior.
         required: false
